@@ -1,0 +1,145 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Netflix Musical</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>🎵 Netflix Musical</h1>
+    <p>As melhores músicas e vídeos em um só lugar</p>
+  </header>
+
+  <!-- ÁUDIOS -->
+  <section>
+    <h2>🎧 Áudios</h2>
+
+    <div class="card">
+      <img src="imagens/img1.jpg" alt="Pela Madrugada Eu Vou">
+      <h3>Pela Madrugada Eu Vou</h3>
+      <p>Música estilo funk automotivo</p>
+      <audio controls autoplay>
+        <source src="audios/pela-madrugada-eu-vou.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="card">
+      <img src="imagens/img2.jpg" alt="Cada Um com Seu Job">
+      <h3>Cada Um com Seu Job</h3>
+      <p>Beat envolvente de trap</p>
+      <audio controls loop>
+        <source src="audios/cada-um-com-seu-job.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <div class="card">
+      <img src="imagens/img3.jpg" alt="Terror das Turbinadas">
+      <h3>Terror das Turbinadas</h3>
+      <p>Som pesado das ruas</p>
+      <audio controls>
+        <source src="audios/terror-das-turbinadas.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+  </section>
+
+  <!-- VÍDEOS -->
+  <section>
+    <h2>🎬 Vídeos</h2>
+
+    <div class="card">
+      <h3>Pela Madrugada Eu Vou</h3>
+      <p>Clipe oficial</p>
+      <video controls poster="imagens/img1.jpg">
+        <source src="videos/pela-madrugada-eu-vou.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <h3>Cada Um com Seu Job</h3>
+      <p>Videoclipe estilizado</p>
+      <video controls poster="imagens/img2.jpg">
+        <source src="videos/cada-um-com-seu-job.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <h3>Terror das Turbinadas</h3>
+      <p>Clipe automotivo</p>
+      <video controls poster="imagens/img3.jpg">
+        <source src="videos/terror-das-turbinadas.mp4" type="video/mp4">
+      </video>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>🎧 Desenvolvido por: Henry Davi</p>
+  </footer>
+
+</div>
+
+
+Style.css
+
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f0f0f;
+  color: white;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+header {
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+section {
+  margin-top: 30px;
+}
+
+.card {
+  background: #222;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  background: #333;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+audio, video {
+  width: 100%;
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background: #1c1c1c;
+  border-radius: 10px;
+}
+</body>
+</html>
